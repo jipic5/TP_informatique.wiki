@@ -17,3 +17,6 @@ Pour ceux qui se demandent - encore - l'utilité de travailler avec un logiciel 
 
 * en français : [gestion de versions](https://fr.wikipedia.org/wiki/Gestion_de_versions)
 * in English : [version control](https://en.wikipedia.org/wiki/Version_control)
+
+[GitHub](https://fr.wikipedia.org/wiki/GitHub) utilise le logiciel de gestion de versions [Git](https://fr.wikipedia.org/wiki/Git). 
+
