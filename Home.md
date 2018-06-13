@@ -1,4 +1,4 @@
-# **Le wiki de nos TP informatique (TP_informatique) !**
+# **Le wiki de nos TP d'informatique (TP_informatique) !**
 
 ## De premières décisions s'imposent ...
 
