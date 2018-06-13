@@ -8,7 +8,7 @@ Une liste de première choses à décider rapidement pour initier correctement l
 * Mode de fonctionnement du projet : le plus simple pour éviter au départ le maximum de conflits serait que chacun travaille sur des parties différents ; soumette ensuite ses modifications aux autres quand il juge qu'il a terminé sa tâche ; les autres corrigeront quand celui qui a travaillé sur cette partie ne la modifie plus.
 * Sous quelle licence sera le projet ([Licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) : attribution, avec partage dans les mêmes conditions, pas commerciale, partage dans les mêmes conditions)?
 * Ne travaille-t-on qu'avec des [logiciels libres](https://fr.wikipedia.org/wiki/Logiciel_libre) ?
-* Y aura-t-il publication de code ?
+* Y aura-t-il publication de codes ?
 * Si nous récupérons des morceaux de codes d'autres personnes, il sera nécessaire de leur demander leur autorisation (ou de leur parents s'ils sont mineurs) pour publier.
 
 ## Pourquoi utiliser un logiciel de gestion de versions 
