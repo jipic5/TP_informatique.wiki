@@ -10,3 +10,10 @@ Une liste de première choses à décider rapidement pour initier correctement l
 * Ne travaille-t-on qu'avec des [logiciels libres](https://fr.wikipedia.org/wiki/Logiciel_libre) ?
 * Y aura-t-il publication de code ?
 * Si nous récupérons des morceaux de codes d'autres personnes, il sera nécessaire de leur demander leur autorisation (ou de leur parents s'ils sont mineurs) pour publier.
+
+## Pourquoi utiliser un logiciel de gestion de versions 
+
+Pour ceux qui se demande (encore) l'utilité de travailler avec un logiciel de gestion de versions : 
+
+* en français : [gestion de versions](https://fr.wikipedia.org/wiki/Gestion_de_versions)
+* in English : [version control](https://en.wikipedia.org/wiki/Version_control)
