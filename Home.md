@@ -1,0 +1,10 @@
+Welcome to the TP_informatique wiki!
+
+Une liste de première choses à décider rapidement pour initier correctement le projet : 
+
+* Réalise-t-on un seul projet comprenant les TP du collège et du lycée ? Ou 2 projets : un pour le collège et un pour le lycée ?
+* Mode de fonctionnement du projet : le plus simple pour éviter au départ le maximum de conflits serait que chacun travaille sur des parties différents ; soumette ensuite ses modifications aux autres quand il juge qu'il a terminé sa tâche ; les autres corrigeront quand celui qui a travaillé sur cette partie ne la modifie plus.
+* Sous quelle licence sera le projet (licence Creative Common, attribution, avec partage dans les mêmes conditions, pas commerciale, partage dans les mêmes conditions)?
+* Ne travaille-t-on qu'avec des logiciels libres ?
+* Y aura-t-il publication de code ?
+* Si nous récupérons des morceaux de codes d'autres personnes, il sera nécessaire de leur demander leur autorisation (ou de leur parents s'ils sont mineurs) pour publier.
