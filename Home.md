@@ -1,5 +1,7 @@
 # **Le wiki de nos TP informatique (TP_informatique) !**
 
+## De premières décisions s'imposent ...
+
 Une liste de première choses à décider rapidement pour initier correctement le projet : 
 
 * Réalise-t-on un seul projet comprenant les [TP](https://fr.wikipedia.org/wiki/Travaux_pratiques) du collège et du lycée ? Ou 2 projets : un pour le collège et un pour le lycée ?
