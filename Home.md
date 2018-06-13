@@ -13,7 +13,7 @@ Une liste de première choses à décider rapidement pour initier correctement l
 
 ## Pourquoi utiliser un logiciel de gestion de versions 
 
-Pour ceux qui se demandent (encore) l'utilité de travailler avec un logiciel de gestion de versions : 
+Pour ceux qui se demandent - encore - l'utilité de travailler avec un logiciel de gestion de versions : 
 
 * en français : [gestion de versions](https://fr.wikipedia.org/wiki/Gestion_de_versions)
 * in English : [version control](https://en.wikipedia.org/wiki/Version_control)
