@@ -1,4 +1,4 @@
-Welcome to the TP_informatique wiki!
+# **Le wiki de nos TP informatique (TP_informatique) !**
 
 Une liste de première choses à décider rapidement pour initier correctement le projet : 
 
