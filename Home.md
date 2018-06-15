@@ -5,7 +5,7 @@
 Une liste de première choses à décider rapidement pour initier correctement le projet : 
 
 * On réalise un seul projet comprenant les [TP](https://fr.wikipedia.org/wiki/Travaux_pratiques) à la fois du collège et du lycée.
-* Mode de fonctionnement du projet : le plus simple pour éviter au départ le maximum de conflits serait que chacun travaille sur des parties différents ; soumette ensuite ses modifications aux autres quand il juge qu'il a terminé sa tâche ; les autres corrigeront quand celui qui a travaillé sur cette partie ne la modifie plus.
+* Mode de fonctionnement du projet : le plus simple pour éviter au départ le maximum de conflits serait que chacun travaille sur des parties différentes ; soumette ensuite ses modifications aux autres quand il juge qu'il a terminé sa tâche ; les autres corrigeront quand celui qui a travaillé sur cette partie ne la modifie plus.
 * Sous quelle licence sera le projet ([Licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) : attribution, avec partage dans les mêmes conditions, pas commerciale, partage dans les mêmes conditions)?
 * Ne travaille-t-on qu'avec des [logiciels libres](https://fr.wikipedia.org/wiki/Logiciel_libre) ?
 * Y aura-t-il publication de codes ?
