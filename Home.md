@@ -2,7 +2,7 @@
 
 ## De premières décisions s'imposent ...
 
-Une liste de première choses à décider rapidement pour initier correctement le projet : 
+Une liste de premiers choix pour initier le projet : 
 
 * On réalise un seul projet comprenant les [TP](https://fr.wikipedia.org/wiki/Travaux_pratiques) à la fois du collège et du lycée.
 * Mode de fonctionnement du projet : le plus simple pour éviter au départ le maximum de conflits serait que chacun travaille sur des parties différentes ; soumette ensuite ses modifications aux autres quand il juge qu'il a terminé sa tâche ; les autres corrigeront quand celui qui a travaillé sur cette partie ne la modifie plus.
