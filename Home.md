@@ -9,6 +9,7 @@ Une liste de premiers choix pour initier le projet :
 * Licence choisie : CC-BY-SA 4.0 qui est une [Licence Creative Commons](https://fr.wikipedia.org/wiki/Licence_Creative_Commons) qui permet l'attribution (l'œuvre peut être librement utilisée, à la condition de l'attribuer à l'auteur en citant son nom) et le partage dans les mêmes conditions (le titulaire des droits peut autoriser à l'avance les modifications ; il peut se superposer l'obligation (SA) pour les œuvres dites dérivées d'être proposées au public avec les mêmes libertés que l'œuvre originale).
 * On ne travaille qu'avec des [logiciels libres](https://fr.wikipedia.org/wiki/Logiciel_libre).
 * Figer l'arborescence le plus tôt possible : séparer les sources (.tex) des fichiers obtenus (.pdf).
+* Ajouter un fichier Makefile pour automatiser la compilation.
 
 ## Pourquoi utiliser un logiciel de gestion de versions 
 
